@@ -1,0 +1,28 @@
+body {
+  font-family: sans-serif;
+  height: 800px;
+  width: 300px;
+}
+
+.calculator {
+  width: 280px;
+  border: 2px solid black;
+}
+
+.display {
+  height: 50px;
+  background-color: #eee;
+  border: 1px solid black;
+  font-size: 24px;
+  text-align: right;
+}
+
+.button-container {
+  display: grid;
+  grid-template-columns: auto auto auto auto;
+}
+
+button {
+  height: 50px;
+  cursor: pointer;
+}
